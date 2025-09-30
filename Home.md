@@ -13,3 +13,9 @@ JwtCraft 🔑 JwtCraft is a .NET library that simplifies the creation and valida
 ```csharp
 using JwtCraft;
 
+JwtOptions.SecretKey = "SecretKey";
+JwtOptions.Audience = "Audience";
+JwtOptions.Issuer = "Issuer";
+JwtOptions.TokenValidInMinutes = 10;
+
+buider.Services.AddJwtAuthentication(builder.Configuration);
